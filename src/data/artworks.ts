@@ -3,7 +3,7 @@ import { ORSAY_ARTWORKS } from './orsay';
 import { POMPIDOU_ARTWORKS } from './pompidou';
 import { Artwork, MuseumWing } from './types';
 
-export type { Artwork, BespokeArtType, Hotspot, MuseumId, MuseumWing } from './types';
+export type { Artwork, Hotspot, MuseumId, MuseumWing } from './types';
 
 export const MUSEUM_WINGS: MuseumWing[] = [
   {

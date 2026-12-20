@@ -648,7 +648,7 @@ export const LOUVRE_ARTWORKS: Artwork[] = [
     year: 'k. 1822',
     medium: 'Sơn dầu trên vải · Cánh Richelieu',
     aspectRatio: 'landscape',
-    imageUrl: wiki('Caspar David Friedrich - The Tree of Crows.jpg'),
+    imageUrl: wiki('Caspar_David_Friedrich_056.jpg'),
     palette: ['#C99B6B', '#544B48', '#1F1E1E'],
     lessonTagline: 'Ngay cả giữa mùa đông khô cằn, rễ sâu vẫn nâng đỡ ta hướng về chân trời sáng',
     dadeQuote:

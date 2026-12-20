@@ -1,23 +1,5 @@
 export type MuseumId = 'louvre' | 'orsay' | 'pompidou';
 
-export type BespokeArtType =
-  | 'matisse'
-  | 'malevich'
-  | 'hoch'
-  | 'brancusi'
-  | 'mondrian'
-  | 'kahlo'
-  | 'okeeffe'
-  | 'picasso'
-  | 'miro'
-  | 'pollock'
-  | 'rothko'
-  | 'klein'
-  | 'basquiat'
-  | 'saintphalle'
-  | 'bourgeois'
-  | 'soulages';
-
 export interface Hotspot {
   x: number;
   y: number;
@@ -35,8 +17,7 @@ export interface Artwork {
   year: string;
   medium: string;
   aspectRatio: 'portrait' | 'landscape' | 'square';
-  imageUrl?: string;
-  bespokeType?: BespokeArtType;
+  imageUrl: string;
   palette: [string, string, string];
   lessonTagline: string;
   dadeQuote: string;

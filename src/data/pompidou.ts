@@ -11,7 +11,7 @@ export const POMPIDOU_ARTWORKS: Artwork[] = [
     year: '1952',
     medium: 'Giấy cắt dán màu bột (Gouaches découpées) · 292 × 386 cm',
     aspectRatio: 'landscape',
-    bespokeType: 'matisse',
+    imageUrl: 'https://uploads8.wikiart.org/images/henri-matisse/the-king-s-sadness-1952.jpg',
     palette: ['#D94B38', '#2E7D5B', '#E5C14B'],
     lessonTagline: 'Khi cánh cửa cũ khép lại, sự sáng tạo vẫn tìm ra cách nở hoa rực rỡ hơn',
     dadeQuote:
@@ -85,7 +85,7 @@ export const POMPIDOU_ARTWORKS: Artwork[] = [
     year: '1915',
     medium: 'Sơn dầu trên vải · Chủ nghĩa Siêu việt (Suprématisme)',
     aspectRatio: 'square',
-    bespokeType: 'malevich',
+    imageUrl: 'https://uploads4.wikiart.org/images/kazimir-malevich/black-cross-1923.jpg!Large.jpg',
     palette: ['#141414', '#EAE4D8', '#78726A'],
     lessonTagline: 'Đôi khi ta cần đưa mọi thứ về điểm không để bắt đầu một chân trời mới',
     dadeQuote:
@@ -122,7 +122,7 @@ export const POMPIDOU_ARTWORKS: Artwork[] = [
     year: '1925',
     medium: 'Cắt dán ảnh (Photomontage) · Phong trào Dada',
     aspectRatio: 'portrait',
-    bespokeType: 'hoch',
+    imageUrl: 'https://uploads6.wikiart.org/images/hannah-hoch/cut-with-the-kitchen-knife-through-the-beer-belly-of-the-weimar-republic-1919.jpg',
     palette: ['#C96B4B', '#3E6B5C', '#E0C78B'],
     lessonTagline: 'Biết đặt câu hỏi với những hình ảnh khuôn mẫu và tự cắt ghép nên câu chuyện của riêng mình',
     dadeQuote:
@@ -159,7 +159,7 @@ export const POMPIDOU_ARTWORKS: Artwork[] = [
     year: '1923 – 1940',
     medium: 'Đồng đánh bóng ánh vàng · Điêu khắc hiện đại',
     aspectRatio: 'portrait',
-    bespokeType: 'brancusi',
+    imageUrl: 'https://uploads0.wikiart.org/images/constantin-brancusi/bird-in-space-1923.jpg!Large.jpg',
     palette: ['#E2C275', '#8C6E3B', '#181614'],
     lessonTagline: 'Tinh giản mọi thứ thừa thãi để chạm tới bản chất thuần khiết của sự bay lên',
     dadeQuote:
@@ -196,7 +196,7 @@ export const POMPIDOU_ARTWORKS: Artwork[] = [
     year: '1936',
     medium: 'Sơn dầu trên vải · Phong trào De Stijl',
     aspectRatio: 'square',
-    bespokeType: 'mondrian',
+    imageUrl: 'https://uploads8.wikiart.org/images/piet-mondrian/composition-with-red-blue-and-yellow-1930.jpg!Large.jpg',
     palette: ['#D93829', '#25539E', '#E8C43C'],
     lessonTagline: 'Tìm thấy sự hài hòa vững chãi giữa những mảng đối lập của cuộc sống',
     dadeQuote:
@@ -233,7 +233,7 @@ export const POMPIDOU_ARTWORKS: Artwork[] = [
     year: '1938',
     medium: 'Sơn dầu trên nhôm & kính vẽ tay · 28,5 × 20,7 cm',
     aspectRatio: 'portrait',
-    bespokeType: 'kahlo',
+    imageUrl: 'https://uploads5.wikiart.org/images/magdalena-carmen-frieda-kahlo-y-calder%C3%B3n-de-rivera/self-portrait-the-frame-1938.jpg!Large.jpg',
     palette: ['#C93B3B', '#2E7D7B', '#E5B44B'],
     lessonTagline: 'Biến vết thương của chính mình thành khu vườn rực rỡ sắc hoa',
     dadeQuote:
@@ -270,7 +270,7 @@ export const POMPIDOU_ARTWORKS: Artwork[] = [
     year: '1924',
     medium: 'Sơn dầu trên vải · Chủ nghĩa Hiện đại Mỹ',
     aspectRatio: 'portrait',
-    bespokeType: 'okeeffe',
+    imageUrl: 'https://uploads0.wikiart.org/images/georgia-o-keeffe/red-and-orange-streak.jpg!Large.jpg',
     palette: ['#C93B2B', '#E5B84B', '#171514'],
     lessonTagline: 'Lắng nghe nhịp đập phóng đại của tự nhiên và giữ lấy tiếng nói độc lập',
     dadeQuote:
@@ -307,7 +307,7 @@ export const POMPIDOU_ARTWORKS: Artwork[] = [
     year: '1935',
     medium: 'Sơn dầu trên vải · 130 × 162 cm',
     aspectRatio: 'landscape',
-    bespokeType: 'picasso',
+    imageUrl: 'https://uploads5.wikiart.org/images/pablo-picasso/a-muse-1935.jpg!Large.jpg',
     palette: ['#3B7A8C', '#E0B44B', '#C94B5A'],
     lessonTagline: 'Nhìn một con người hay một sự việc từ nhiều góc độ cùng lúc sẽ mở ra sáng tạo',
     dadeQuote:
@@ -344,7 +344,7 @@ export const POMPIDOU_ARTWORKS: Artwork[] = [
     year: '1961',
     medium: 'Sơn dầu trên vải · 270 × 355 cm',
     aspectRatio: 'landscape',
-    bespokeType: 'miro',
+    imageUrl: 'https://uploads6.wikiart.org/images/joan-miro/blue-ii.jpg!Large.jpg',
     palette: ['#1D5EC9', '#D93B2B', '#111111'],
     lessonTagline: 'Giữ cho tâm hồn một bầu trời xanh rộng lớn để những giấc mơ tự do bay lượn',
     dadeQuote:
@@ -381,7 +381,7 @@ export const POMPIDOU_ARTWORKS: Artwork[] = [
     year: '1948',
     medium: 'Sơn men trên giấy bồi lên vải · Action Painting',
     aspectRatio: 'landscape',
-    bespokeType: 'pollock',
+    imageUrl: 'https://uploads8.wikiart.org/00375/images/jackson-pollock/number-19.jpg!Large.jpg',
     palette: ['#D4D4D4', '#D94B38', '#E0B84C'],
     lessonTagline: 'Trong sự hỗn loạn tưởng chừng vô định vẫn ẩn chứa nhịp điệu của tự do',
     dadeQuote:
@@ -418,7 +418,7 @@ export const POMPIDOU_ARTWORKS: Artwork[] = [
     year: '1957',
     medium: 'Sơn dầu trên vải · Hội họa Trường màu (Color Field)',
     aspectRatio: 'portrait',
-    bespokeType: 'rothko',
+    imageUrl: 'https://uploads2.wikiart.org/images/mark-rothko/no-14-1960.jpg!Large.jpg',
     palette: ['#1E3A6E', '#2E7D6B', '#E8E3D5'],
     lessonTagline: 'Đứng thật gần và lặng im đủ lâu để cảm xúc bên trong tự cất tiếng nói',
     dadeQuote:
@@ -455,7 +455,7 @@ export const POMPIDOU_ARTWORKS: Artwork[] = [
     year: '1960',
     medium: 'Bột màu nguyên chất & nhựa tổng hợp trên vải · International Klein Blue',
     aspectRatio: 'portrait',
-    bespokeType: 'klein',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/bc/IKB_191.jpg',
     palette: ['#002FA7', '#0A44D4', '#001966'],
     lessonTagline: 'Cái vô hình và sự thuần khiết có sức hút mạnh mẽ vượt trên mọi ồn ào',
     dadeQuote:
@@ -492,7 +492,7 @@ export const POMPIDOU_ARTWORKS: Artwork[] = [
     year: '1983',
     medium: 'Acrylic, phấn dầu & cắt dán trên vải',
     aspectRatio: 'square',
-    bespokeType: 'basquiat',
+    imageUrl: 'https://uploads5.wikiart.org/images/jean-michel-basquiat/bird-on-money.jpg!Large.jpg',
     palette: ['#E2B83B', '#D94734', '#2C6BA0'],
     lessonTagline: 'Tiếng nói chân thật và ngọn lửa nổi loạn sẽ không bao giờ bị chôn vùi',
     dadeQuote:
@@ -529,7 +529,7 @@ export const POMPIDOU_ARTWORKS: Artwork[] = [
     year: '1963',
     medium: 'Điêu khắc lắp ghép & nhựa tổng hợp · Nghệ thuật Đương đại',
     aspectRatio: 'portrait',
-    bespokeType: 'saintphalle',
+    imageUrl: 'https://uploads2.wikiart.org/images/niki-de-sainte-phalle/nana-1968.jpg!Large.jpg',
     palette: ['#E85D75', '#E5C14B', '#3E92CC'],
     lessonTagline: 'Dám rũ bỏ nỗi đau quá khứ để bước ra với sức sống rực rỡ và hân hoan',
     dadeQuote:
@@ -566,7 +566,7 @@ export const POMPIDOU_ARTWORKS: Artwork[] = [
     year: '1992',
     medium: 'Nghệ thuật sắp đặt: tháp nước gỗ, thủy tinh, vải · Cell',
     aspectRatio: 'square',
-    bespokeType: 'bourgeois',
+    imageUrl: 'https://uploads8.wikiart.org/images/louise-bourgeois/precious-liquid-1992.jpg',
     palette: ['#8C7458', '#A6B8C4', '#1E1A17'],
     lessonTagline: 'Nước mắt, mồ hôi và ký ức đều là những giọt tinh chất quý giá tạo nên con người ta',
     dadeQuote:
@@ -603,7 +603,7 @@ export const POMPIDOU_ARTWORKS: Artwork[] = [
     year: '2002',
     medium: 'Sơn acrylic dày trên vải · Outrenoir',
     aspectRatio: 'square',
-    bespokeType: 'soulages',
+    imageUrl: 'https://uploads5.wikiart.org/images/pierre-soulages/peinture-130-x-81-cm-20-03-2004-2004.jpg',
     palette: ['#18181A', '#5E5850', '#D9B67E'],
     lessonTagline: 'Ngay cả trong bóng tối sâu thẳm nhất, ánh sáng vẫn phản chiếu nếu ta biết nhìn',
     dadeQuote:
@@ -620,7 +620,7 @@ export const POMPIDOU_ARTWORKS: Artwork[] = [
         x: 42,
         y: 42,
         label: 'Rãnh sơn bắt sáng',
-        whisper: 'Hãy di chuyển chuột qua bức tranh này — như Mona bước đi trước Outrenoir, ánh sáng sẽ chuyển động theo chính góc nhìn của bạn.',
+        whisper: 'Những vết cào dày mỏng trên lớp sơn đen của Soulages phản chiếu ánh đèn bảo tàng theo từng bước chân người xem.',
       },
       {
         x: 64,
