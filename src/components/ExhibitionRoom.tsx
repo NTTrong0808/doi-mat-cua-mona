@@ -4,13 +4,17 @@ import {
   BookmarkPlus,
   ChevronLeft,
   ChevronRight,
+  Clock,
   Eye,
   EyeOff,
+  GitBranch,
   PenLine,
   Sparkles,
+  User,
   X,
 } from 'lucide-react';
 import { Artwork, MUSEUM_WINGS } from '../data/artworks';
+import { ARTWORK_CONTEXTS } from '../data/context';
 import { ArtworkVisual } from './ArtworkVisual';
 
 interface ExhibitionRoomProps {
@@ -24,7 +28,7 @@ interface ExhibitionRoomProps {
   onUpdateNote: (id: string, note: string) => void;
 }
 
-type StoryTab = 'story' | 'meaning' | 'lesson';
+type StoryTab = 'context' | 'story' | 'meaning' | 'lesson';
 
 function renderItalicized(text: string): React.ReactNode[] {
   const parts = text.split(/(\*[^*]+\*)/g);
@@ -46,11 +50,12 @@ export const ExhibitionRoom: React.FC<ExhibitionRoomProps> = ({
   note,
   onUpdateNote,
 }) => {
-  const [activeTab, setActiveTab] = useState<StoryTab>('story');
+  const [activeTab, setActiveTab] = useState<StoryTab>('context');
   const [eyesClosed, setEyesClosed] = useState(false);
   const [activeHotspotIdx, setActiveHotspotIdx] = useState<number | null>(0);
 
   const wing = MUSEUM_WINGS.find((w) => w.id === artwork.museumId);
+  const ctx = ARTWORK_CONTEXTS[artwork.id];
 
   // Reset local view state when switching artworks
   useEffect(() => {
@@ -195,6 +200,7 @@ export const ExhibitionRoom: React.FC<ExhibitionRoomProps> = ({
               <p className="editorial-artist-line">
                 {artwork.artist} · {artwork.year}
               </p>
+              {ctx && <p className="editorial-era-badge">{ctx.era}</p>}
             </div>
             <button
               className="close-btn"
@@ -210,15 +216,23 @@ export const ExhibitionRoom: React.FC<ExhibitionRoomProps> = ({
             {renderItalicized(artwork.dadeQuote)}
           </blockquote>
 
-          {/* 3 Storytelling Tabs */}
-          <div className="story-tabs" role="tablist">
+          {/* 4 Logical Storytelling Tabs */}
+          <div className="story-tabs story-tabs--four" role="tablist">
+            <button
+              role="tab"
+              aria-selected={activeTab === 'context'}
+              className={`story-tab ${activeTab === 'context' ? 'story-tab--active' : ''}`}
+              onClick={() => setActiveTab('context')}
+            >
+              Tác giả & Thời kỳ
+            </button>
             <button
               role="tab"
               aria-selected={activeTab === 'story'}
               className={`story-tab ${activeTab === 'story' ? 'story-tab--active' : ''}`}
               onClick={() => setActiveTab('story')}
             >
-              Câu chuyện ngắn
+              Câu chuyện
             </button>
             <button
               role="tab"
@@ -228,7 +242,7 @@ export const ExhibitionRoom: React.FC<ExhibitionRoomProps> = ({
               }`}
               onClick={() => setActiveTab('meaning')}
             >
-              Ý nghĩa bức tranh
+              Giải mã tranh
             </button>
             <button
               role="tab"
@@ -238,9 +252,32 @@ export const ExhibitionRoom: React.FC<ExhibitionRoomProps> = ({
               }`}
               onClick={() => setActiveTab('lesson')}
             >
-              Bài học đọng lại
+              Bài học
             </button>
           </div>
+
+          {activeTab === 'context' && ctx && (
+            <div className="context-stack">
+              <div className="context-block">
+                <div className="context-block-label">
+                  <User size={13} /> Sơ lược tác giả
+                </div>
+                <p className="context-block-text">{renderItalicized(ctx.artistBio)}</p>
+              </div>
+              <div className="context-block">
+                <div className="context-block-label">
+                  <Clock size={13} /> Bối cảnh thời kỳ vẽ
+                </div>
+                <p className="context-block-text">{renderItalicized(ctx.historicalContext)}</p>
+              </div>
+              <div className="context-block context-block--link">
+                <div className="context-block-label">
+                  <GitBranch size={13} /> Mạch liên kết trong sách
+                </div>
+                <p className="context-block-text">{renderItalicized(ctx.bookConnection)}</p>
+              </div>
+            </div>
+          )}
 
           {activeTab === 'story' && (
             <p className="story-body">{renderItalicized(artwork.shortStory)}</p>

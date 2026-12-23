@@ -15,15 +15,15 @@ export const LOUVRE_ARTWORKS: Artwork[] = [
       'Vénus et les trois Grâces offrant des présents à une jeune fille - Sandro Botticelli - Musée du Louvre Peintures RF 321.jpg'
     ),
     palette: ['#C8A26A', '#8C5E48', '#4A5D52'],
-    lessonTagline: 'Học cách mở rộng đôi tay để đón nhận món quà của cuộc đời',
+    lessonTagline: 'Vòng tròn của Ba Nữ Thần Sắc Đẹp: Cho đi, đón nhận và trao trả',
     dadeQuote:
-      '«Đừng khép lòng lại trước nỗi sợ, Mona à. Cũng như cô gái trong bức bích họa này, hãy chìa vạt áo ra để đón lấy từng bông hoa mà cuộc sống trao tặng.»',
+      '«Ba nữ thần nắm tay nhau thành một vòng tròn khép kín: người thứ nhất cho đi, người thứ hai đón nhận, người thứ ba trao trả. Đừng khép lòng lại trước nỗi sợ, Mona à — hãy học cách đón nhận món quà của cuộc đời.»',
     shortStory:
-      'Chiều thứ Tư đầu tiên sau cơn mù tạm thời kéo dài 63 phút, thay vì đưa Mona đến phòng khám tâm lý, ông ngoại Henry (Dadé) bí mật dẫn cô bé 10 tuổi vào Louvre. Giữa hàng vạn tác phẩm, ông chỉ dừng lại đúng một bức bích họa đã phai màu theo năm tháng của Botticelli — nơi cô gái Giovanna đang nhẹ nhàng giơ vạt áo đón những đóa hoa từ thần Vệ Nữ.',
+      'Chiều thứ Tư đầu tiên sau cơn mù tạm thời 63 phút, ông ngoại Henry (Dadé) bí mật dẫn Mona vào Louvre thay vì đến phòng khám tâm lý. Trước bức bích họa được gỡ từ biệt thự Villa Lemmi (Florence) vốn vẽ để mừng đám cưới quý tộc của nàng Giovanna degli Albizzi năm 1486, Dadé kể cho cháu về vòng tròn trao – nhận của Thần Vệ Nữ và Ba Nữ Thần Sắc Đẹp.',
     meaning:
-      'Dù thời gian đã làm bong tróc nhiều mảng tường bích họa, phần đẹp nhất của bức tranh không nằm ở sự hoàn hảo mà ở cử chỉ trao và nhận đầy tin cậy. Ba nữ thần tượng trưng cho Vẻ đẹp, Duyên dáng và Hân hoan.',
+      'Ở thời Phục Hưng Sơ Kỳ, Botticelli tôn vinh đường nét mềm mại và vẻ đẹp thanh thoát. Bốn nhân vật bên trái là thần Vệ Nữ và Ba Nữ Thần Sắc Đẹp (Aglaea – Rực rỡ, Euphrosyne – Hân hoan, Thalia – Nở rộ) tượng trưng cho chu trình *Cho đi – Đón nhận – Trao trả*. Dù nhiều mảng vữa đã bong tróc theo năm tháng, cử chỉ mở vạt áo đón hoa của Giovanna vẫn nguyên vẹn vẻ tin cậy.',
     lesson:
-      'Cuộc đời không bao giờ hoàn hảo không tì vết, nhưng luôn có những món quà nhỏ bé đang chờ ta đón lấy. Biết cách đón nhận bằng lòng biết ơn là bước đầu tiên để không bị nỗi lo âu đánh gục.',
+      'Cho đi là cao quý, nhưng biết *đón nhận* bằng trái tim rộng mở và rồi *trao trả* lại cho đời còn khó hơn thế. Giữa nỗi lo mất thị lực, bài học mở đầu của Dadé là hãy mở lòng đón lấy từng bông hoa vẻ đẹp mà cuộc sống gửi tới.',
     memoryAnchor: 'Giơ vạt áo đón những bông hoa dịu dàng giữa bức tường phai màu.',
     hotspots: [
       {
@@ -52,15 +52,15 @@ export const LOUVRE_ARTWORKS: Artwork[] = [
     aspectRatio: 'portrait',
     imageUrl: wiki('Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg'),
     palette: ['#A88B5A', '#56614A', '#2B251E'],
-    lessonTagline: 'Mỉm cười dịu dàng trước những điều bí ẩn và chưa rõ phía trước',
+    lessonTagline: 'Hiệu ứng domino của nụ cười: mỉm cười dịu dàng trước thế giới hoang vu',
     dadeQuote:
-      '«Sau lưng nàng là một khung cảnh hoang vu, mờ sương và khó đoán — y như tương lai vậy. Thế nhưng nàng vẫn chọn mỉm cười với cuộc sống.»',
+      '«Nụ cười có hiệu ứng domino kỳ diệu, Mona à — khi cháu mỉm cười với thế giới, thế giới sẽ mỉm cười lại. Sau lưng nàng là khung cảnh hoang vu mờ sương, nhưng nàng vẫn giữ nụ cười bình thản ấy.»',
     shortStory:
-      'Mona mang trùng tên với bức chân dung nổi tiếng nhất hành tinh. Giữa đám đông chen chúc giơ điện thoại chụp ảnh ở Louvre, Dadé giúp cháu gái luồn lên hàng đầu để thật sự *nhìn* nàng La Joconde bằng đôi mắt trần. Leonardo da Vinci đã giữ bức tranh bên mình suốt 16 năm cho đến lúc qua đời.',
+      'Tuần thứ hai, Mona đối diện với bức chân dung trùng tên mình — nàng Lisa Gherardini do Leonardo da Vinci vẽ từ năm 1503 và mang theo bên mình suốt 16 năm cho đến khi qua đời tại Pháp. Giữa đám đông chen chúc giơ điện thoại ở Salle des États, Dadé chỉ cho cháu thấy điều khiến bức tranh nhỏ bé này trở thành kiệt tác: kỹ thuật *sfumato* và sức mạnh lan tỏa của một nụ cười.',
     meaning:
-      'Kỹ thuật *sfumato* xóa nhòa mọi đường viền cứng nhắc quanh khóe môi và đôi mắt, khiến nụ cười của Mona Lisa thay đổi theo góc nhìn và tâm trạng người xem. Phía sau nàng là những con đường quanh co dẫn vào vùng núi sương mù hoang vắng.',
+      'Khác với nét viền rõ ràng của Botticelli tuần trước, Leonardo dùng kỹ thuật *sfumato* (phủ hàng chục lớp sơn dầu mỏng như khói) làm tan biến mọi đường biên quanh mắt và khóe môi. Nhờ nghiên cứu giải phẫu và quang học, ông tạo ra một nụ cười "sống" — khi nhìn thẳng vào môi nàng nụ cười dịu đi, khi nhìn vào mắt nàng nụ cười lại hiện rõ. Phía sau là thiên nhiên nguyên sơ, bất định như tương lai.',
     lesson:
-      'Ta không thể kiểm soát hết những khúc quanh mờ mịt phía trước. Nhưng ta luôn có quyền giữ cho mình một nụ cười điềm tĩnh, nhân hậu và bao dung trước cuộc đời.',
+      'Ta không thể biết trước những khúc quanh mờ mịt phía sau hay trước mắt mình, nhưng một nụ cười nhân hậu và điềm tĩnh luôn có sức lan tỏa như hiệu ứng domino — làm dịu cả thế giới bên ngoài lẫn nỗi lo bên trong ta.',
     memoryAnchor: 'Một nụ cười khẽ giữa làn sương sfumato và dãy núi vô định phía sau.',
     hotspots: [
       {
@@ -95,15 +95,15 @@ export const LOUVRE_ARTWORKS: Artwork[] = [
     aspectRatio: 'portrait',
     imageUrl: wiki('La-belle-jardiniere.jpg'),
     palette: ['#5D82A6', '#B85042', '#9C8E5E'],
-    lessonTagline: 'Nuôi dưỡng sự điềm tĩnh và cân bằng nội tâm giữa thế giới ồn ào',
+    lessonTagline: 'Nuôi dưỡng sự điềm tĩnh và cân bằng hài hòa (sự thanh thản nội tâm)',
     dadeQuote:
-      '«Khi mọi thứ xung quanh gào thét và xô đẩy, hãy dựng trong lòng mình một hình tam giác vững chãi và bầu trời trong vắt như tranh Raphaël.»',
+      '«Raphaël học nét mềm mại của Leonardo nhưng chọn sự trong sáng, cân đối tuyệt đối. Khi thế giới bên ngoài ồn ào phán xét, hãy nuôi dưỡng sự điềm nhiên thanh thản trong lòng mình.»',
     shortStory:
-      'Sau một tuần căng thẳng ở trường học và những ánh mắt tò mò từ bạn bè, Mona đến Louvre trong tâm trạng bồn chồn. Dadé dẫn cô bé dừng lại trước bức *La Belle Jardinière* của thiên tài trẻ Raphaël — người đã tạo nên chuẩn mực tuyệt đối về sự hài hòa và tĩnh tại.',
+      'Tuần thứ ba, Dadé giới thiệu "chàng hoàng tử của các họa sĩ" — Raphaël, thiên tài trẻ tuổi sống vẹn tròn trong vẻ đẹp và qua đời khi mới 37 tuổi. Trước bức *La Belle Jardinière* (Đức Mẹ, Chúa Hài Đồng và Thánh Gioan nhỏ), Mona cảm nhận được một khoảng lặng kỳ diệu tách biệt hẳn khỏi những lo âu ở trường học.',
     meaning:
-      'Raphaël sắp đặt ba nhân vật trong một bố cục hình kim tự tháp hoàn hảo, tạo cảm giác vững chãi và bình yên tức thì. Bầu trời xanh ngắt dần chuyển sang sắc vàng dịu ở đường chân trời, không có kịch tính dữ dội, chỉ có sự bình thản.',
+      'Raphaël tiếp thu bố cục hình kim tự tháp từ Leonardo da Vinci nhưng thổi vào đó ánh sáng trong trẻo và đường nét thanh thoát hoàn mỹ. Ba nhân vật liên kết bằng những ánh nhìn đầy yêu thương trên đồng cỏ hoa dại, tạo ra trạng thái cân bằng tuyệt đối giữa trời – đất – con người.',
     lesson:
-      'Sự bình thản không phải là vô cảm, mà là khả năng giữ tâm trí đứng vững trước những phán xét và xáo trộn bên ngoài. Khi bên trong cân bằng, thế giới bên ngoài sẽ thôi làm ta tổn thương.',
+      'Giữa những ồn ào, so sánh và phán xét của cuộc đời, khả năng giữ cho tâm trí một sự *điềm nhiên* (lãnh đạm trước sóng gió ngoài thân nhưng vẫn đầy yêu thương bên trong) chính là cội nguồn của sự vững vàng.',
     memoryAnchor: 'Bố cục kim tự tháp vững chãi dưới bầu trời xanh trong vắt không gợn mây.',
     hotspots: [
       {
@@ -132,15 +132,15 @@ export const LOUVRE_ARTWORKS: Artwork[] = [
     aspectRatio: 'landscape',
     imageUrl: wiki('Le Concert champêtre, by Titian, from C2RMF retouchedFXD.jpg'),
     palette: ['#7E623C', '#9E3D2E', '#4F6346'],
-    lessonTagline: 'Hòa mình vào niềm vui giản dị của âm nhạc, thiên nhiên và tình bạn',
+    lessonTagline: 'Sức mạnh của sắc màu, âm nhạc và sự hòa điệu giữa con người với thiên nhiên',
     dadeQuote:
-      '«Mona à, cháu có nghe thấy tiếng đàn lute và tiếng suối chảy trong bức tranh này không? Hạnh phúc đôi khi chỉ là ngồi dưới bóng cây cùng những người ta thương.»',
+      '«Ở Florence, người ta đề cao đường nét (*disegno*), còn ở Venice, Titian tôn thờ sắc màu (*colore*)! Hai cô gái kia không nói chuyện với hai chàng trai — họ chính là hiện thân vô hình của âm nhạc và thi ca đang ngân vang.»',
     shortStory:
-      'Trong phòng tranh lớn cạnh *Mona Lisa*, Dadé chỉ cho cháu thấy một bức họa ấm áp ngập tràn sắc vàng mật ong của thành Venice. Hai chàng trai trẻ đang gảy đàn giữa đồng cỏ, còn hai nàng thơ của âm nhạc và thi ca hiện diện bên cạnh — như thể nghệ thuật chỉ hiện hình khi trái tim biết lắng nghe.',
+      'Ngay đối diện *Mona Lisa* là kiệt tác ngập tràn ánh nắng mật ong của trường phái Venice. Dadé kể cho Mona câu chuyện thú vị về nguồn gốc bí ẩn của bức tranh: suốt hàng thế kỷ các nhà sử học tranh cãi liệu người vẽ nó là Giorgione hay cậu học trò thiên tài Titian khi mới đôi mươi.',
     meaning:
-      'Titian là bậc thầy của màu sắc ấm áp và ánh sáng chiều tà. Hai người phụ nữ trong tranh không hề giao tiếp với hai chàng trai, bởi họ là hiện thân vô hình của cảm hứng thi ca và âm nhạc đang ngân vang trong không gian.',
+      'Titian phá vỡ sự nghiêm cẩn của hội họa Florence bằng những mảng màu vàng ấm, đỏ thẫm và xanh lục rực rỡ đầy cảm giác (*colore*). Hai người phụ nữ khỏa thân không giao tiếp với hai chàng trai mặc đồ quý tộc và mục đồng — họ là những nàng thơ vô hình của Thi ca và Âm nhạc, chỉ hiện ra khi trái tim hòa điệu cùng thiên nhiên.',
     lesson:
-      'Đừng quên nuôi dưỡng phần thi vị của tâm hồn. Giữa những lo toan thường nhật, âm nhạc, thiên nhiên và những cuộc trò chuyện chân thành chính là nguồn nước mát giữ cho lòng ta không khô cằn.',
+      'Cuộc sống không chỉ có lý trí và những đường kẻ rạch ròi. Hãy để sắc màu, âm nhạc, thiên nhiên và sự rung cảm giác quan nuôi dưỡng tâm hồn — vì những điều đẹp nhất đôi khi vô hình với mắt thường nhưng hiện hữu với trái tim.',
     memoryAnchor: 'Ánh nắng mật ong thành Venice phủ lên tiếng đàn giữa đồng cỏ chiều.',
     hotspots: [
       {
@@ -169,15 +169,15 @@ export const LOUVRE_ARTWORKS: Artwork[] = [
     aspectRatio: 'portrait',
     imageUrl: wiki('Dying slave Louvre MR 1590, Louvre.jpg'),
     palette: ['#D9CFC1', '#8A8073', '#24211E'],
-    lessonTagline: 'Khao khát tự do có thể cất lên ngay cả khi ta cảm thấy bị trói buộc',
+    lessonTagline: 'Giữ vững phẩm giá, sức kháng cự và vẻ đẹp của sự bất toàn (non-finito)',
     dadeQuote:
-      '«Michelangelo nói bức tượng đã nằm sẵn trong khối đá, ông chỉ gọt bỏ phần đá thừa để giải phóng nó. Con người cũng vậy — tự do bắt đầu từ bên trong.»',
+      '«Michelangelo cãi nhau với Giáo hoàng, sống cô độc nhưng chưa bao giờ ngừng chiến đấu với khối đá để giải phóng con người bên trong. Ngay cả khi bị trói buộc, linh hồn vẫn có thể tự do và kiêu hãnh.»',
     shortStory:
-      'Hôm nay hai ông cháu xuống tầng trệt ngắm điêu khắc. Mona chạm nhẹ ánh mắt vào bức tượng đá cẩm thạch cao hơn hai mét: chàng trai trẻ nhắm mắt, một tay vắt lên đầu, ngực bị quấn dải băng trói nhưng gương mặt lại thanh thản đến lạ kỳ — không biết chàng đang đau đớn hay đang chìm vào giấc mơ tự do.',
+      'Tuần thứ năm, hai ông cháu rời các bức tranh hai chiều để xuống tầng trệt ngắm điêu khắc ba chiều của Michelangelo — đối thủ huyền thoại của cả Leonardo lẫn Raphaël. Bức tượng *Người nô lệ đang hấp hối* vốn được tạc cho dự án lăng mộ khổng lồ dang dở suốt 40 năm của Giáo hoàng Julius II.',
     meaning:
-      'Michelangelo cố ý để phần chân tượng và con khỉ phía sau còn thô ráp chưa chạm xong (*non-finito*), tạo nên sự tương phản mạnh mẽ giữa phần thân người mềm mại như có hơi thở và khối đá nặng nề đang níu giữ.',
+      'Khác với vẻ êm đềm của Raphaël, Michelangelo mang sức mạnh nội tâm dữ dội (*terribilità*). Ông cố tình để phần đá dưới chân và chú khỉ phía sau còn thô nhám chưa hoàn thiện (*non-finito*), nhấn mạnh cuộc đấu tranh vĩnh cửu giữa linh hồn khao khát vươn lên và vật chất níu kéo. Gương mặt chàng trai lại thanh thản như đang mơ giữa lúc bị trói buộc.',
     lesson:
-      'Ai cũng có những sợi dây vô hình trói buộc mình — nỗi sợ, bệnh tật hay định kiến. Nhưng không một sợi dây nào có thể giam cầm được khát vọng tự do và phẩm giá của tâm hồn.',
+      'Con người ai cũng mang những vết nứt, sự dang dở và những sợi dây vô hình trói buộc. Nhưng phẩm giá thực sự nằm ở sức kháng cự âm thầm và vẻ đẹp bất toàn của một tâm hồn không bao giờ chịu khuất phục.',
     memoryAnchor: 'Chàng trai bằng đá cẩm thạch vươn vai thoát khỏi khối đá thô ráp.',
     hotspots: [
       {
@@ -206,15 +206,15 @@ export const LOUVRE_ARTWORKS: Artwork[] = [
     aspectRatio: 'portrait',
     imageUrl: wiki('La Bohémienne - Frans Hals - Musée du Louvre Peintures MI 926.jpg'),
     palette: ['#B3835B', '#7A3E2D', '#2A231E'],
-    lessonTagline: 'Sống hồn nhiên, phóng khoáng và tận hưởng trọn vẹn từng khoảnh khắc',
+    lessonTagline: 'Sống tự do, táo bạo và giữ tiếng cười rạng rỡ phá tan vẻ nghiêm trang giả tạo',
     dadeQuote:
-      '«Nhìn nét cọ phóng khoáng của Frans Hals kìa! Không gò bó, không giả tạo — cô gái này dạy ta cách cười thật tươi và sống trọn vẹn cho hiện tại.»',
+      '«Sau những vị thần và tượng đài nước Ý, ta sang phương Bắc gặp Frans Hals ở Haarlem! Ông vẽ thẳng lên gỗ không cần phác thảo cầu kỳ — chỉ vài nhát cọ phóng khoáng là bắt trọn cả tiếng cười và sự tự do của cô gái du mục.»',
     shortStory:
-      'Sau nhiều bức họa trang nghiêm thời Phục Hưng, Mona bật cười thích thú trước bức chân dung rạng rỡ của Frans Hals. Cô gái tóc xõa tự nhiên, má ửng hồng, ánh mắt tinh nghịch liếc sang bên như vừa nghe một câu chuyện vui ngay ngoài khung tranh.',
+      'Tuần thứ sáu đánh dấu bước chuyển lớn: rời nước Ý Phục Hưng thế kỷ XVI sang Hà Lan thế kỷ XVII — Thời kỳ Hoàng kim của hội họa Bắc Âu. Dadé đưa Mona đến trước *La Bohémienne* của Frans Hals, người họa sĩ phóng khoáng ở thành phố Haarlem nổi tiếng với khả năng bắt trọn nụ cười và chuyển động sống động nhất lịch sử hội họa.',
     meaning:
-      'Frans Hals vẽ bằng những nét cọ nhanh, dứt khoát và đầy năng lượng — trước cả trường phái Ấn tượng hơn hai thế kỷ! Ông không cố biến nhân vật thành tượng đài mà bắt trọn khoảnh khắc sống động nhất của một con người bằng xương bằng thịt.',
+      'Frans Hals sử dụng kỹ thuật *alla prima* (vẽ trực tiếp bằng những nét cọ nhanh, dứt khoát, thấy rõ từng vệt sơn trắng trên cổ áo và mái tóc). Khác hẳn những bức chân dung quý tộc nghiêm nghị, cô gái du mục liếc mắt tinh nghịch, mỉm cười tự nhiên đầy thách thức trước mọi khuôn phép khắt khe.',
     lesson:
-      'Đừng quá nghiêm trọng hóa bản thân hay sống mãi trong khuôn phép nặng nề. Sự hồn nhiên, niềm vui sống tự nhiên và ánh mắt biết đùa vui là liều thuốc kỳ diệu giữ cho tâm hồn luôn trẻ trung.',
+      'Đừng để những khuôn mẫu cứng nhắc hay nỗi lo âu đánh cắp sự hồn nhiên của bạn. Tiếng cười chân thật, thái độ sống phóng khoáng và lòng dũng cảm là chính mình luôn tỏa ra sức sống mạnh mẽ nhất.',
     memoryAnchor: 'Ánh mắt tinh nghịch và nụ cười phóng khoáng giữa những nét cọ tự do.',
     hotspots: [
       {

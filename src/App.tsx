@@ -17,6 +17,7 @@ import {
   MUSEUM_WINGS,
   MuseumId,
 } from './data/artworks';
+import { ARTWORK_CONTEXTS } from './data/context';
 import { ArtworkVisual } from './components/ArtworkVisual';
 import { ExhibitionRoom } from './components/ExhibitionRoom';
 import { MemoryDeckModal } from './components/MemoryDeckModal';
@@ -88,12 +89,15 @@ export function App() {
       const matchesWing = selectedWing === 'all' || art.museumId === selectedWing;
       if (!matchesWing) return false;
       if (!q) return true;
+      const ctx = ARTWORK_CONTEXTS[art.id];
       return (
         art.titleVi.toLowerCase().includes(q) ||
         art.titleOriginal.toLowerCase().includes(q) ||
         art.artist.toLowerCase().includes(q) ||
         art.lessonTagline.toLowerCase().includes(q) ||
-        art.lesson.toLowerCase().includes(q)
+        art.lesson.toLowerCase().includes(q) ||
+        (ctx?.era.toLowerCase().includes(q) ?? false) ||
+        (ctx?.artistBio.toLowerCase().includes(q) ?? false)
       );
     });
   }, [selectedWing, searchQuery]);
@@ -431,6 +435,11 @@ export function App() {
                     </div>
                     <h3 className="plaque-title">{artwork.titleVi}</h3>
                     <div className="plaque-artist">{artwork.artist}</div>
+                    {ARTWORK_CONTEXTS[artwork.id] && (
+                      <div className="plaque-era">
+                        {ARTWORK_CONTEXTS[artwork.id].era}
+                      </div>
+                    )}
                     <p className="plaque-lesson">“{artwork.lessonTagline}”</p>
                   </div>
                 </button>
